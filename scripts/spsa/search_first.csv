@@ -1,0 +1,94 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# First SPSA parameter set for minimice_spsa: the pruning, reduction and extension constants of the
+# Initial search parameters (constants from the Reckless-profile search, prior to MiniMice SPSA tuning).
+# One parameter per line: name, type, start, min, max, c_end, r_end
+#   name   a search parameter name from src/search/params.h (a UCI option in a MINIMICE_TUNING build)
+#   type   int or float
+#   start  the current default in params.h
+#   min    lowest value the tuner may try: half the default (twice it for a negative default), inside the declared range
+#   max    highest value the tuner may try: twice the default (half of it for a negative default)
+#   c_end  perturbation size at the last iteration: 1/20 of max - min, at least 1
+#   r_end  learning-rate ratio at the end: a_end = r_end * c_end^2
+# Blank lines and lines starting with '#' are ignored. Left out on purpose: time management,
+# the sf_* switches and their constants, history bonus formulas, move-picker weights, table replacement,
+# depth gates and other structural parameters.
+
+# Evaluation scale, aspiration, optimism, correction
+eval_scale, int, 973, 652, 1460, 40.4, 0.002
+asp_delta_base, int, 13, 6, 26, 1, 0.002
+ev_opt_mul, int, 169, 84, 338, 12.7, 0.002
+corr_div, int, 77, 38, 154, 5.8, 0.002
+
+# Hindsight, razoring, reverse futility
+hs_red_margin, int, 59, 30, 118, 4.4, 0.002
+razor_base, int, 299, 150, 598, 22.4, 0.002
+razor_mul, int, 252, 126, 504, 18.9, 0.002
+rfp_dsq_mul, int, 1125, 562, 2250, 84.4, 0.002
+rfp_d_mul, int, 26, 13, 52, 1.95, 0.002
+rfp_improving, int, 77, 38, 154, 5.8, 0.002
+rfp_corr_mul, int, 519, 260, 1038, 38.9, 0.002
+
+# Null move, ProbCut, singular extensions
+nmp_depth_mul, int, 9, 4, 18, 1, 0.002
+nmp_base, int, 286, 143, 572, 21.45, 0.002
+nmp_r_base, int, 5154, 2577, 10308, 386.55, 0.002
+nmp_r_depth, int, 271, 136, 542, 20.3, 0.002
+nmp_r_diff_mul, int, 535, 268, 1070, 40.1, 0.002
+pc_margin, int, 269, 134, 538, 20.2, 0.002
+pc_improving, int, 72, 36, 144, 5.4, 0.002
+se_double_pv, int, 200, 100, 400, 15, 0.002
+se_triple_pv, int, 288, 144, 576, 21.6, 0.002
+
+# Late move pruning, futility, SEE thresholds
+lmp_base, int, 2515, 1258, 5030, 188.6, 0.002
+lmp_quad, int, 946, 473, 1892, 70.95, 0.002
+fp_depth_mul, int, 88, 44, 176, 6.6, 0.002
+fp_hist_mul, int, 63, 32, 126, 4.7, 0.002
+fp_alpha_bonus, int, 88, 44, 176, 6.6, 0.002
+fp_base, int, -114, -228, -57, 8.55, 0.002
+bnfp_depth_mul, int, 71, 36, 142, 5.3, 0.002
+bnfp_victim_mul, int, 81, 40, 162, 6.1, 0.002
+see_q_dsq, int, -16, -32, -8, 1.2, 0.002
+see_q_d, int, 52, 26, 104, 3.9, 0.002
+see_q_hist, int, -21, -42, -10, 1.6, 0.002
+see_n_d, int, -36, -72, -18, 2.7, 0.002
+see_n_hist, int, -32, -64, -16, 2.4, 0.002
+
+# Late move reductions
+lmr_log_mul, int, 250, 125, 500, 18.75, 0.002
+lmr_mc_mul, int, 65, 32, 130, 4.9, 0.002
+lmr_corr_mul, int, 3183, 1592, 6366, 238.7, 0.002
+lmr_alpha_raises, int, 1300, 650, 2600, 97.5, 0.002
+lmr_quiet_base, int, 1972, 986, 3944, 147.9, 0.002
+lmr_quiet_hist, int, 154, 77, 308, 11.55, 0.002
+lmr_noisy_base, int, 1452, 726, 2904, 108.9, 0.002
+lmr_noisy_hist, int, 109, 54, 218, 8.2, 0.002
+lmr_pv_base, int, 411, 206, 822, 30.8, 0.002
+lmr_pv_delta, int, 421, 210, 842, 31.6, 0.002
+lmr_ttpv_base, int, 371, 186, 742, 27.8, 0.002
+lmr_ttpv_alpha, int, 656, 328, 1312, 49.2, 0.002
+lmr_ttpv_depth, int, 824, 412, 1648, 61.8, 0.002
+lmr_recapture, int, 910, 455, 1820, 68.25, 0.002
+lmr_cut_base, int, 1762, 881, 3524, 132.15, 0.002
+lmr_cut_no_ttmove, int, 2116, 1058, 4232, 158.7, 0.002
+lmr_noimp_base, int, 438, 219, 876, 32.85, 0.002
+lmr_check, int, 966, 483, 1932, 72.45, 0.002
+lmr_child_cutoff, int, 1604, 802, 3208, 120.3, 0.002
+lmr_tt_below_alpha, int, 600, 300, 1200, 45, 0.002
+lmr_deeper_margin, int, 50, 25, 100, 3.75, 0.002
+
+# Full-depth search reductions
+fds_log_mul, int, 238, 119, 476, 17.85, 0.002
+fds_quiet_base, int, 1427, 714, 2854, 107, 0.002
+fds_noisy_base, int, 1098, 549, 2196, 82.35, 0.002
+fds_ttpv_base, int, 897, 448, 1794, 67.3, 0.002
+fds_ttpv_depth, int, 1127, 564, 2254, 84.5, 0.002
+fds_cut_base, int, 1450, 725, 2900, 108.75, 0.002
+fds_cut_no_ttmove, int, 2200, 1100, 4400, 165, 0.002
+fds_ttmove, int, 3316, 1658, 6632, 248.7, 0.002
+fds_thresh1, int, 3072, 1536, 6144, 230.4, 0.002
+fds_thresh2, int, 5687, 2844, 11374, 426.5, 0.002
+
+# Quiescence
+qs_fut_base, int, 104, 52, 208, 7.8, 0.002
+qs_see_margin, int, 81, 40, 162, 6.1, 0.002

@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Recorded output from Mouse-MoE Python reader (mouse_moe.{shards,v6,teacher,policy_map})
+# on synthetic fixture tests/data/lc0_sample/sample_shard.tar
+# Columns: game ply stm piece_count game_res bt4_w bt4_d bt4_l top_move_idx
+sample/game_001.gz 0 0 32 2 0.600098 0.300049 0.099976 322
+sample/game_001.gz 1 1 32 0 0.199951 0.300049 0.500000 322
+sample/game_001.gz 2 0 4 1 0.500000 0.399902 0.099976 795
+sample/game_002.gz 0 0 3 0 0.049988 0.150024 0.799805 100
+sample/game_002.gz 1 0 3 2 0.950195 0.040009 0.010002 1515

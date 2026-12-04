@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Source: https://www.chessprogramming.org/Chess960_Perft_Results
+# First 10 Shredder-FEN positions, depths 1..4 (verbatim counts from CPW)
+# Format: <6-field Shredder-FEN> ; <depth> <nodes> ; ...
+bqnb1rkr/pp3ppp/3ppn2/2p5/5P2/P2P4/NPP1P1PP/BQ1BNRKR w HFhf - 2 9 ; 1 21 ; 2 528 ; 3 12189 ; 4 326672
+2nnrbkr/p1qppppp/8/1ppb4/6PP/3PP3/PPP2P2/BQNNRBKR w HEhe - 1 9 ; 1 21 ; 2 807 ; 3 18002 ; 4 667366
+b1q1rrkb/pppppppp/3nn3/8/P7/1PPP4/4PPPP/BQNNRKRB w GE - 1 9 ; 1 20 ; 2 479 ; 3 10471 ; 4 273318
+qbbnnrkr/2pp2pp/p7/1p2pp2/8/P3PP2/1PPP1KPP/QBBNNR1R w hf - 0 9 ; 1 22 ; 2 593 ; 3 13440 ; 4 382958
+1nbbnrkr/p1p1ppp1/3p4/1p3P1p/3Pq2P/8/PPP1P1P1/QNBBNRKR w HFhf - 0 9 ; 1 28 ; 2 1120 ; 3 31058 ; 4 1171749
+qnbnr1kr/ppp1b1pp/4p3/3p1p2/8/2NPP3/PPP1BPPP/QNB1R1KR w HEhe - 1 9 ; 1 29 ; 2 899 ; 3 26578 ; 4 824055
+q1bnrkr1/ppppp2p/2n2p2/4b1p1/2NP4/8/PPP1PPPP/QNB1RRKB w ge - 1 9 ; 1 30 ; 2 860 ; 3 24566 ; 4 732757
+qbn1brkr/ppp1p1p1/2n4p/3p1p2/P7/6PP/QPPPPP2/1BNNBRKR w HFhf - 0 9 ; 1 25 ; 2 635 ; 3 17054 ; 4 465806
+qnnbbrkr/1p2ppp1/2pp3p/p7/1P5P/2NP4/P1P1PPP1/Q1NBBRKR w HFhf - 0 9 ; 1 24 ; 2 572 ; 3 15243 ; 4 384260
+qn1rbbkr/ppp2p1p/1n1pp1p1/8/3P4/P6P/1PP1PPPK/QNNRBB1R w hd - 2 9 ; 1 28 ; 2 811 ; 3 23175 ; 4 679699
